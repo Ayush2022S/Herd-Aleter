@@ -1,0 +1,68 @@
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f4f7f6;
+  color: #333;
+  padding: 20px;
+}
+
+.App {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #1a535c;
+  text-align: center;
+}
+
+.trending-container {
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+h2 {
+  border-bottom: 2px solid #4ecdc4;
+  padding-bottom: 10px;
+  margin-top: 0;
+}
+
+.trending-list {
+  list-style-type: none;
+  padding: 0;
+}
+
+.trending-item {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+
+.trending-item:last-child {
+  border-bottom: none;
+}
+
+.trending-item:hover {
+  background-color: #f9f9f9;
+}
+
+.product-id {
+  font-weight: bold;
+  color: #ff6b6b;
+}
+
+.product-stats span {
+  margin-left: 20px;
+  color: #555;
+  font-size: 0.9em;
+}
+
+.no-trends {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
